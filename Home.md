@@ -1,4 +1,4 @@
-![Capsule Render](https://capsule-render.vercel.app/api?type=waving&align=center&height=130&color=FE5000&text=🎨%20Projeto%20de%20MDS%20🎨&section=header&reversal=false&fontSize=30&fontColor=FF9C4A&fontAlignY=65)
+![Capsule Render](https://capsule-render.vercel.app/api?type=waving&align=center&height=130&color=FE5000&text=🎨%20Projeto%20LPQ%20🎨&section=header&reversal=false&fontSize=30&fontColor=FF9C4A&fontAlignY=65)
 
 Este repositório contém o projeto de modelagem de software desenvolvido para a disciplina Modelagem de Software Orientado a Objetos – CC6522 do Centro Universitário FEI, 2º Semestre de 2025. O trabalho tem como objetivo modelar um sistema de controle da linha de produção de tintas de uma grande empresa química, atualmente baseado em processos manuais.
 
