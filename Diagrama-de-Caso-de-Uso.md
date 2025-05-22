@@ -43,3 +43,14 @@ graph LR
         PCP -- Envia Comando Produção --> UC5
     end
 ```
+
+### Descrição dos Casos de Uso:
+
+- **Monitorar Status dos Equipamentos:** O operador acompanha em tempo real o status de todas as válvulas, bombas e tanques na linha de produção.
+- **Controlar Válvula:** O operador pode abrir/fechar válvulas de base (V1, V2, V9-V16) ou ajustar a vazão de válvulas de corante (V3-V8).
+- **Controlar Bomba:** O operador ajusta a potência das bombas B1 e B2 para controlar a vazão das bases.
+- **Liberar Esvaziamento de Tanque:** O operador autoriza a entrada de caminhões para esvaziar os tanques.
+- **Iniciar Produção de Tinta:** A central de monitoramento comanda o início da produção de uma cor, com base nas informações do sistema de PCP.
+- **Gerar Relatório de Produção:** O operador solicita e a central de monitoramento emite relatórios diários sobre as quantidades produzidas de cada produto.
+- **Receber Dados de Sensores:** O sistema recebe informações dos sensores de pressão nas linhas e nível dos tanques.
+- **Reverter Status de Válvula de Segurança:** Em caso de problema, o operador pode reverter o status de qualquer válvula por questões de segurança.
