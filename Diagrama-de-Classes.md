@@ -100,8 +100,7 @@ classDiagram
     SistemaControle "1" -- "1" RelatorioProducao : gera >
 ```
 
-Descrição das Classes:
-
+### Descrição:
 - **SistemaControle:** Representa o software de controle central. Contém métodos para interagir com todos os componentes da linha e gerenciar a produção.
 - **Equipamento:** Classe abstrata base para todos os componentes físicos da linha de produção (bombas, válvulas, tanques, misturadores, sensores).
 - **Bomba:** Representa as bombas B1 e B2. Possui a funcionalidade de ajustar a potência para controlar a vazão.
