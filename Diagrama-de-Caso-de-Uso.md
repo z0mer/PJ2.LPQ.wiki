@@ -1,5 +1,3 @@
-# Diagrama de Caso de Uso
-
 ```mermaid
 graph LR
 
