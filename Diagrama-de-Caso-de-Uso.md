@@ -42,8 +42,7 @@ graph LR
     end
 ```
 
-### Descrição dos Casos de Uso:
-
+### Descrição:
 - **Monitorar Status dos Equipamentos:** O operador acompanha em tempo real o status de todas as válvulas, bombas e tanques na linha de produção.
 - **Controlar Válvula:** O operador pode abrir/fechar válvulas de base (V1, V2, V9-V16) ou ajustar a vazão de válvulas de corante (V3-V8).
 - **Controlar Bomba:** O operador ajusta a potência das bombas B1 e B2 para controlar a vazão das bases.
