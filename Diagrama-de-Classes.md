@@ -1,5 +1,3 @@
-# Diagrama de Classes
-
 ```mermaid
 classDiagram
     class SistemaControle {
