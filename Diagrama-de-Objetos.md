@@ -1,19 +1,29 @@
-```mermaid
-%% Diagrama de Objetos
-objectDiagram
-    SistemaControle1: SistemaControle
-    Operador1: OperadorCentral {nome="João", turno="Manhã"}
-    Bomba1: Bomba {id="B1", potencia=75}
-    Valvula1: ValvulaCorante {id="V3", estado="Aberta", posicaoVazao=5}
-    Tanque1: Tanque {id="E7", nivel=250, capacidade=1000}
-    Corante1: Corante {tipo="Azul", quantidade=15}
+![Diagrama de Objetos](https://github.com/z0mer/PJ2.LPQ/blob/main/DiagramaDeObjetos.png)
 
-    SistemaControle1 .. Operador1 : opera
-    SistemaControle1 .. Bomba1 : controla
-    SistemaControle1 .. Valvula1 : controla
-    SistemaControle1 .. Tanque1 : controla
-    Valvula1 .. Corante1 : regula
-```
+## Descrição ⬇️
 
-### Descrição:
-O Diagrama de Objetos (opcional) mostra instâncias específicas das classes e seus relacionamentos em um determinado momento. Neste exemplo, ele ilustra o estado do sistema durante a produção de um lote de tinta, mostrando um operador específico, uma bomba, uma válvula, um tanque e um corante específicos, e seus valores de atributos.
+**Propósito:** capturar um **snapshot** das instâncias em execução num determinado momento.
+
+- **Instâncias e Atributos**  
+  - **OrdemProducao: PCP** (id=OP-9876, produto=Tinta Acrílica BR-203, quantidade=5000L, prioridade=Alta)  
+  - **CentralMonitoramento: Central** (id=CM-2025-001, status=Ativo, ultimaAtualizacao=2025-06-15T14:30)  
+  - **Caminhao: Transporte** (placa=XYZ-9F83, capacidade=8000L, status=Aguardando)  
+  - **TanqueE9: Tanque** (capacidade=10000L, nivelAtual=7500L, produto=Tinta Acrílica BR-203, status=Disponível)  
+  - **Misturador2: Misturador** (velocidade=1200rpm, tempoCiclo=15min, status=Misturando)  
+  - **BombaB1: Bomba** (vazao=85%, pressao=2.3Bar, status=Operando)  
+  - **ValvulaV3: ValvulaCorante** (posicao=5/8, corante=Azul-205, vazao=120mL/s)
+
+- **Ligações de Instância**  
+  - CentralMonitoramento controla e monitora TanqueE9  
+  - CentralMonitoramento libera carga no Caminhao  
+  - Caminhao carrega TanqueE9  
+  - TanqueE9 e BombaB1 alimentam Misturador2  
+  - Misturador2 mistura corante via ValvulaV3
+
+- **Legenda de Status**  
+  | Componente    | Status            |
+  |---------------|-------------------|
+  | Bomba B1      | Operando (85 %)   |
+  | Válvula V3    | Posição 5/8       |
+  | Tanque E9     | 75 % cheio        |
+  | Misturador 2  | Ativo             |
