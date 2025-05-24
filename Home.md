@@ -14,6 +14,18 @@ A linha de produção de tintas produz dois tipos de tinta, utilizando matérias
 
 - Monitoramento e Segurança: coletar dados de sensores de pressão e nível, permitir intervenção manual em caso de falhas e gerar relatórios diários de produção.
 
+## Diagramas 📊
+
+| Diagrama|Link|
+|---------------------------|----------------------------------------------------|
+|Diagrama de Casos de Uso|https://github.com/z0mer/PJ2.LPQ/wiki/Diagrama-de-Caso-de-Uso|
+|Diagrama de Classes|https://github.com/z0mer/PJ2.LPQ/wiki/Diagrama-de-Classes|
+|Diagrama de Componentes|https://github.com/z0mer/PJ2.LPQ/wiki/Diagrama-de-Componentes|
+|Diagrama de Estados|https://github.com/z0mer/PJ2.LPQ/wiki/Diagrama-de-Estados|
+|Diagrama de Implantação|https://github.com/z0mer/PJ2.LPQ/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o|
+|Diagrama de Objetos|https://github.com/z0mer/PJ2.LPQ/wiki/Diagrama-de-Objetos|
+|Diagrama de Sequência|https://github.com/z0mer/PJ2.LPQ/wiki/Diagrama-de-Sequ%C3%AAncia|
+
 ## Autores ✒️  
 
 | Anna Carolina Zomer ⬇️ <br> [![GitHub](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/z0mer) | Humberto Pellegrini ⬇️ <br> [![GitHub](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/Humbertin07) |
