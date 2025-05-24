@@ -1,24 +1,21 @@
-```mermaid
-%% Diagrama de Implantação
-graph TD
-    subgraph Rede da Indústria
-        NodeA(Servidor de Aplicação - Sistema de Controle)
-        NodeB(Servidor de Banco de Dados)
-        NodeC(Estação de Trabalho - Central de Monitoramento)
-        NodeD(Gateways de Comunicação PLC/CLP)
-    end
+![Diagrama de Implantação](https://github.com/z0mer/PJ2.LPQ/blob/main/DiagramaDeImplantacao.png)
 
-    subgraph Linha de Produção
-        NodeE(Controladores PLC/CLP)
-        NodeF["Equipamentos (Bombas, Válvulas, Sensores, Misturadores, Tanques)"]
-    end
+## Descrição ⬇️
 
-    NodeA -- Conecta-se a --> NodeB
-    NodeC -- Acessa Interface Web/Desktop --> NodeA
-    NodeA -- Envia Comandos/Recebe Dados --> NodeD
-    NodeD -- Comunica com --> NodeE
-    NodeE -- Controla/Lê --> NodeF
-```
+**Propósito:** representar o **ambiente físico** e onde cada componente é executado.
 
-### Descrição:
-O Diagrama de Implantação descreve a arquitetura física do sistema, mostrando como os componentes de software são implantados nos nós de hardware. Os nós representam servidores, estações de trabalho, controladores e equipamentos físicos. As conexões mostram como esses nós se comunicam.
+- **Nó “Servidor Central”**  
+  - Hospeda ControleProdução, GerenciadorBombas, GerenciadorVálvulas, MisturadorController, Monitoramento, BancoDados
+
+- **Nó “PLC Equipamentos”**  
+  - Executa EquipamentosInterface para comunicação industrial
+
+- **Nó “Estação HMI Central”**  
+  - Roda InterfaceOperador
+
+- **Nó “Sensores e Atuadores”**  
+  - Contém fisicamente Sensores, Válvulas & Bombas, Misturadores, Tanques
+
+- **Redes e Conexões**  
+  - **Rede Industrial:** I/O-Link, Modbus TCP, Profinet  
+  - **LAN/TCP:** comunicação entre Estação HMI, Servidor Central e Sistemas Corporativos
